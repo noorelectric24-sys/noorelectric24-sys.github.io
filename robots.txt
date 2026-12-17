@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://noorelectric24-sys.github.io/sitemap.xml
